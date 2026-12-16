@@ -22,7 +22,7 @@ const SKIP_DIRS = new Set([
   '.git', '.github', '.wrangler', '.claude', 'node_modules',
   'scripts', 'templates', 'migrations', 'functions', 'src',
   'css', 'js', 'images', 'videos', 'data', 'content-strategy',
-  'tools', 'scratch', 'playbooks'
+  'tools', 'scratch', 'playbooks', 'proposals'
 ]);
 
 /* Individual pages that must never be indexed.
